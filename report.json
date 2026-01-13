@@ -1,0 +1,34 @@
+{
+  "problems": [
+    {
+      "id": "1",
+      "module_name": "config",
+      "file": "order_processing/config.py",
+      "test_file": "tests/test_config.py"
+    },
+    {
+      "id": "2",
+      "module_name": "constants",
+      "file": "order_processing/constants.py",
+      "test_file": "tests/test_constants.py"
+    },
+    {
+      "id": "3",
+      "module_name": "exceptions",
+      "file": "order_processing/exceptions.py",
+      "test_file": "tests/test_exceptions.py"
+    },
+    {
+      "id": "4",
+      "module_name": "logger",
+      "file": "order_processing/logger.py",
+      "test_file": "tests/test_logger.py"
+    },
+    {
+      "id": "5",
+      "module_name": "notifier",
+      "file": "order_processing/notifier.py",
+      "test_file": "tests/test_notifier.py"
+    }
+  ]
+}
