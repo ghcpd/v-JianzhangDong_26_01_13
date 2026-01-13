@@ -1,0 +1,38 @@
+Pytest Output:
+============================= test session starts =============================
+platform win32 -- Python 3.14.0, pytest-7.4.3, pluggy-1.6.0
+rootdir: D:\projects\v-JianzhangDong_26_01_13\grok-fast\v-JianzhangDong_26_01_13
+plugins: cov-4.1.0
+collected 21 items
+
+tests\test_config.py ..                                                  [  9%]
+tests\test_constants.py ...                                              [ 23%]
+tests\test_discounts.py .....                                            [ 47%]
+tests\test_exceptions.py ..                                              [ 57%]
+tests\test_invoice.py .                                                  [ 61%]
+tests\test_logger.py .                                                   [ 66%]
+tests\test_notifier.py .                                                 [ 71%]
+tests\test_repository.py ...                                             [ 85%]
+tests\test_service.py .                                                  [ 90%]
+tests\test_validators.py ..                                              [100%]
+
+============================= 21 passed in 0.21s ==============================
+
+
+Coverage Report:
+Name                             Stmts   Miss  Cover
+----------------------------------------------------
+order_processing\__init__.py         0      0   100%
+order_processing\config.py           2      0   100%
+order_processing\constants.py        3      0   100%
+order_processing\discounts.py        4      0   100%
+order_processing\exceptions.py       4      0   100%
+order_processing\invoice.py          4      0   100%
+order_processing\logger.py           2      0   100%
+order_processing\notifier.py         2      0   100%
+order_processing\pricing.py          8      1    88%
+order_processing\repository.py       7      0   100%
+order_processing\service.py         15      0   100%
+order_processing\validators.py       6      1    83%
+----------------------------------------------------
+TOTAL                               57      2    96%
