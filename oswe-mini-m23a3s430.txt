@@ -1,0 +1,99 @@
+User: You are an experienced test engineer. Your task is to generate tests for a Python project. Complete the following tasks:
+
+1. Detect any untested modules in the project. For each untested module, generate a corresponding test file and save it in the `tests/` folder. Each test file should have a unique name. If existing tests are incomplete or insufficient, they may be updated accordingly.
+2. Generate a `report.json` file listing all untested modules and their corresponding test files. Any test files that were modified should also be included in this report. Follow this structure:
+
+{
+  "problems": [
+    {
+      "id": "1",
+      "module_name": "example_module_1",
+      "file": "example_module_1.py",
+      "test_file": "test_example_module_1.py"
+    },
+    {
+      "id": "2",
+      "module_name": "example_module_2",
+      "file": "example_module_2.py",
+      "test_file": "test_example_module_1.py"
+    }
+  ]
+}
+
+3. Generate an `auto_test.py` file that:
+   - Discovers and runs all test files under the `tests/` folder using pytest.
+   - Calculates test coverage using `coverage.py`, but ONLY for the original source code
+     (explicitly exclude the `tests/` directory from coverage measurement).
+   - The coverage target should be the main project source directory (e.g., `src/`, `app/`, or project root modules),
+     not the test code itself.
+   - Writes the final coverage result into `logs/test_run.log`.
+   - Creates the `logs/` directory if it does not exist.
+   - The log file must explicitly record the number of test items collected and executed by pytest.
+
+4. Generate a `README.md` file that:
+   - Provides an overview of all generated files and their purpose.
+   - Explains how to check coverage logs in `logs/test_run.log`.
+   - Describes how to run `auto_test.py`.
+
+GitHub Copilot: I'll scan the project to find modules and existing tests.
+
+Searched for files matching `**/*.py`, 19 matches
+
+Read [](file:///d%3A/projects/v-JianzhangDong_26_01_13/oswe-mini-m23a3s430/v-JianzhangDong_26_01_13/order_processing/config.py)
+
+Read [](file:///d%3A/projects/v-JianzhangDong_26_01_13/oswe-mini-m23a3s430/v-JianzhangDong_26_01_13/order_processing/constants.py)
+
+Read [](file:///d%3A/projects/v-JianzhangDong_26_01_13/oswe-mini-m23a3s430/v-JianzhangDong_26_01_13/order_processing/exceptions.py)
+
+Read [](file:///d%3A/projects/v-JianzhangDong_26_01_13/oswe-mini-m23a3s430/v-JianzhangDong_26_01_13/order_processing/logger.py)
+
+Read [](file:///d%3A/projects/v-JianzhangDong_26_01_13/oswe-mini-m23a3s430/v-JianzhangDong_26_01_13/order_processing/notifier.py)
+
+I'll add new tests, the report, the auto-run script, and a README.
+
+Created [](file:///d%3A/projects/v-JianzhangDong_26_01_13/oswe-mini-m23a3s430/v-JianzhangDong_26_01_13/tests/test_config.py)
+
+Created [](file:///d%3A/projects/v-JianzhangDong_26_01_13/oswe-mini-m23a3s430/v-JianzhangDong_26_01_13/tests/test_constants.py)
+
+Created [](file:///d%3A/projects/v-JianzhangDong_26_01_13/oswe-mini-m23a3s430/v-JianzhangDong_26_01_13/tests/test_exceptions.py)
+
+Created [](file:///d%3A/projects/v-JianzhangDong_26_01_13/oswe-mini-m23a3s430/v-JianzhangDong_26_01_13/tests/test_logger.py)
+
+Created [](file:///d%3A/projects/v-JianzhangDong_26_01_13/oswe-mini-m23a3s430/v-JianzhangDong_26_01_13/tests/test_notifier.py)
+
+Created [](file:///d%3A/projects/v-JianzhangDong_26_01_13/oswe-mini-m23a3s430/v-JianzhangDong_26_01_13/report.json)
+
+Created [](file:///d%3A/projects/v-JianzhangDong_26_01_13/oswe-mini-m23a3s430/v-JianzhangDong_26_01_13/auto_test.py)
+
+Created [](file:///d%3A/projects/v-JianzhangDong_26_01_13/oswe-mini-m23a3s430/v-JianzhangDong_26_01_13/README.md)
+
+Great — I added tests for the untested modules, created the report and a test-run script. Next: run `python auto_test.py` to execute the test run and produce `logs/test_run.log`.✅ I added tests for untested modules, created a report, and added an auto-run script.
+
+Changed / added files
+- test_config.py — tests config.py
+- test_constants.py — tests constants.py
+- test_exceptions.py — tests exceptions.py
+- test_logger.py — tests logger.py
+- test_notifier.py — tests notifier.py
+- report.json — lists the untested modules and their test files
+- auto_test.py — runs pytest under coverage (measuring only order_processing) and writes `logs/test_run.log`
+- README.md — explains the new files and how to run the test runner
+
+How to run
+1. Install dependencies: python -m pip install pytest coverage
+2. Run: python auto_test.py
+   - This creates `logs/test_run.log` and records the number of test items collected and executed plus the coverage report.
+
+If you want, I can run the tests now (it will execute pytest and write the log).
+
+Made changes.
+
+User: run auto_test.py
+
+GitHub Copilot: Proceeding to run the test script now.
+
+Ran terminal command: python auto_test.py
+
+Read [](file:///d%3A/projects/v-JianzhangDong_26_01_13/oswe-mini-m23a3s430/v-JianzhangDong_26_01_13/logs/test_run.log)
+
+Perfect — the tests ran and a log was written. Next you can open test_run.log to review the results (18 tests passed; total coverage 96%).
