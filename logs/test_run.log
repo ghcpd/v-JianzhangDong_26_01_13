@@ -1,0 +1,26 @@
+timestamp: 2026-01-13T02:00:30.133344Z
+collected_items: 0
+executed_tests: 24
+
+--- PYTEST OUTPUT ---
+........................                                                 [100%]
+24 passed in 0.07s
+
+
+--- COVERAGE REPORT ---
+Name                             Stmts   Miss  Cover   Missing
+--------------------------------------------------------------
+order_processing\__init__.py         0      0   100%
+order_processing\config.py           2      0   100%
+order_processing\constants.py        3      0   100%
+order_processing\discounts.py        4      0   100%
+order_processing\exceptions.py       4      0   100%
+order_processing\invoice.py          4      0   100%
+order_processing\logger.py           2      0   100%
+order_processing\notifier.py         2      0   100%
+order_processing\pricing.py          8      1    88%   7
+order_processing\repository.py       7      0   100%
+order_processing\service.py         15      0   100%
+order_processing\validators.py       6      1    83%   8
+--------------------------------------------------------------
+TOTAL                               57      2    96%
