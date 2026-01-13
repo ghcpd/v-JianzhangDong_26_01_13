@@ -1,0 +1,62 @@
+======================================================================
+TEST EXECUTION REPORT
+======================================================================
+
+Total Test Items Collected: unknown
+
+PYTEST OUTPUT:
+----------------------------------------------------------------------
+============================= test session starts =============================
+platform win32 -- Python 3.14.0, pytest-7.4.3, pluggy-1.6.0
+rootdir: D:\projects\v-JianzhangDong_26_01_13\Claude-haiku-4.5\v-JianzhangDong_26_01_13
+plugins: cov-4.1.0
+collected 47 items
+
+tests\test_config.py ...                                                 [  6%]
+tests\test_constants.py .....                                            [ 17%]
+tests\test_discounts.py .....                                            [ 27%]
+tests\test_exceptions.py ......                                          [ 40%]
+tests\test_invoice.py .                                                  [ 42%]
+tests\test_logger.py .....                                               [ 53%]
+tests\test_notifier.py ......                                            [ 65%]
+tests\test_pricing.py ..........                                         [ 87%]
+tests\test_repository.py ...                                             [ 93%]
+tests\test_service.py .                                                  [ 95%]
+tests\test_validators.py ..                                              [100%]
+
+---------- coverage: platform win32, python 3.14.0-final-0 -----------
+Name                             Stmts   Miss  Cover   Missing
+--------------------------------------------------------------
+order_processing\__init__.py         0      0   100%
+order_processing\config.py           2      0   100%
+order_processing\constants.py        3      0   100%
+order_processing\discounts.py        4      0   100%
+order_processing\exceptions.py       4      0   100%
+order_processing\invoice.py          4      0   100%
+order_processing\logger.py           2      0   100%
+order_processing\notifier.py         2      0   100%
+order_processing\pricing.py          8      0   100%
+order_processing\repository.py       7      0   100%
+order_processing\service.py         15      0   100%
+order_processing\validators.py       6      1    83%   8
+--------------------------------------------------------------
+TOTAL                               57      1    98%
+Coverage HTML written to dir htmlcov
+
+
+============================= 47 passed in 0.27s ==============================
+
+
+======================================================================
+COVERAGE REPORT
+======================================================================
+Coverage is calculated for: order_processing/
+Excluded from coverage: tests/
+
+For detailed coverage report, see htmlcov/index.html
+
+======================================================================
+EXECUTION STATUS
+======================================================================
+Status: SUCCESS ✓
+Exit Code: 0
