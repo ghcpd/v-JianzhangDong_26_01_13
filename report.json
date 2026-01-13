@@ -1,0 +1,40 @@
+{
+  "problems": [
+    {
+      "id": "1",
+      "module_name": "config",
+      "file": "config.py",
+      "test_file": "test_config.py"
+    },
+    {
+      "id": "2",
+      "module_name": "constants",
+      "file": "constants.py",
+      "test_file": "test_constants.py"
+    },
+    {
+      "id": "3",
+      "module_name": "exceptions",
+      "file": "exceptions.py",
+      "test_file": "test_exceptions.py"
+    },
+    {
+      "id": "4",
+      "module_name": "logger",
+      "file": "logger.py",
+      "test_file": "test_logger.py"
+    },
+    {
+      "id": "5",
+      "module_name": "notifier",
+      "file": "notifier.py",
+      "test_file": "test_notifier.py"
+    },
+    {
+      "id": "6",
+      "module_name": "pricing",
+      "file": "pricing.py",
+      "test_file": "test_pricing.py"
+    }
+  ]
+}
